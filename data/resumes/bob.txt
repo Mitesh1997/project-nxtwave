@@ -1,0 +1,6 @@
+Bob Smith
+Data Analyst
+
+Skills: Excel, SQL, Python
+Experience: 1 year working as a data analyst.
+Education: Master of Data Science

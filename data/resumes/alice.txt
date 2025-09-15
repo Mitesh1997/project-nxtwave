@@ -1,0 +1,6 @@
+Alice Johnson
+Software Engineer
+
+Skills: Python, SQL, AWS, Django, React
+Experience: 3 years working as a backend developer using Python and Django.
+Education: Bachelor of Computer Science
